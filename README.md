@@ -44,6 +44,10 @@ Built natively with **Kotlin**, **Jetpack Compose**, **Media3 / ExoPlayer**, and
 | <img src="docs/screenshots/login.jpg" alt="WaveBits login Screen" width="210" /> | <img src="docs/screenshots/ytmusic.jpg" alt="WaveBits YT Music home Screen" width="210" /> | <img src="docs/screenshots/mood.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/background.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
 | Login with Spotify, YT Music , Jio savan | Yt music home ( sync your librery by conect gmail) | pay song as you mood  | set coustom photo or video as background |
 ---
+## Look UI ⚡
+| Immersive Look |
+| :---: |
+<img src="docs/screenshots/banner.png" alt="WaveBits Banner" width="100%" />
 
 ## 🚀 Features
 
