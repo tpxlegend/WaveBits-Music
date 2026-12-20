@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="docs/screenshots/banner.png" alt="WaveBits Banner" width="100%" />
+<img src="Logo/nothing-x.png" alt="WaveBits Banner" width="40%" />
 
-<br />
 <br />
 
 # WaveBits
