@@ -46,7 +46,11 @@ Built natively with **Kotlin**, **Jetpack Compose**, **Media3 / ExoPlayer**, and
 ## Look UI ⚡
 | Immersive Look |
 | :---: |
-<img src="docs/screenshots/banner.png" alt="WaveBits Banner" width="100%" />
+<img src="docs/screenshots/banner.png" alt="Immersive Look" width="100%" />
+
+| Nothing-X Look |
+| :---: |
+<img src="docs/screenshots/1797151840472.png" alt="Nothin-X Look" width="100%" />
 
 ## 🚀 Features
 
